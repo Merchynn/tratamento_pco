@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials
+.env
+*.env
+
+# Input, output and logs
+*.csv
+*.txt
+*.xlsx
+*.json
+*.log
+data/
+output/
+
+# Database and temporary artifacts
+*.bak
+*.tmp
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
